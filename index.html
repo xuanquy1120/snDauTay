@@ -329,6 +329,8 @@
                     <a class="nav-link text-text-main text-sm font-medium hover:text-primary transition-colors relative"
                         href="#info" data-section="info">Thông tin</a>
                     <a class="nav-link text-text-main text-sm font-medium hover:text-primary transition-colors relative"
+                        href="#album" data-section="album">Album Ảnh</a>
+                    <a class="nav-link text-text-main text-sm font-medium hover:text-primary transition-colors relative"
                         href="#wishes" data-section="wishes">Lời chúc</a>
                 </nav>
                 <div class="flex items-center gap-2 sm:gap-3">
@@ -374,6 +376,13 @@
                         </span>
                     </a>
                     <a class="nav-link-mobile text-text-main text-sm font-medium hover:text-primary transition-colors py-2 px-4 rounded-lg hover:bg-primary/5"
+                        href="#album" data-section="album">
+                        <span class="flex items-center gap-2">
+                            <span class="material-symbols-outlined text-lg">photo_library</span>
+                            Album Ảnh
+                        </span>
+                    </a>
+                    <a class="nav-link-mobile text-text-main text-sm font-medium hover:text-primary transition-colors py-2 px-4 rounded-lg hover:bg-primary/5"
                         href="#wishes" data-section="wishes">
                         <span class="flex items-center gap-2">
                             <span class="material-symbols-outlined text-lg">favorite</span>
@@ -384,7 +393,8 @@
             </div>
         </div>
     </header>
-    <div id="main-content" class="page-initial relative flex min-h-screen w-full flex-col overflow-x-hidden">
+    <div id="main-content"
+        class="page-initial relative flex min-h-screen w-full flex-col overflow-x-hidden overflow-y-hidden">
         <section id="home"
             class="relative w-full pt-24 pb-12 md:pt-28 md:pb-20 px-4 flex justify-center bg-gradient-to-b from-background-light via-primary-light/30 to-background-light overflow-hidden">
             <div class="absolute top-10 left-10 w-16 h-16 opacity-10 rotate-12 animate-float"
@@ -461,8 +471,9 @@
                             class="flex items-center justify-center rounded-full h-12 px-8 bg-primary text-white text-base font-bold shadow-xl shadow-primary/20 hover:bg-primary/90 transition-all">
                             Xác nhận tham dự
                         </button>
-                        <button
-                            class="flex items-center justify-center rounded-full h-12 px-8 bg-white border border-primary/20 text-primary text-base font-bold hover:bg-primary-light transition-all">
+                        <button id="album-view-btn"
+                            class="flex items-center justify-center rounded-full h-12 px-8 bg-white border border-primary/20 text-primary text-base font-bold hover:bg-primary-light transition-all gap-2">
+                            <span class="material-symbols-outlined">photo_library</span>
                             Xem album ảnh
                         </button>
                     </div>
@@ -787,12 +798,12 @@
                         <label for="phone" class="block text-text-main text-sm font-semibold">
                             <span class="flex items-center gap-2">
                                 <span class="material-symbols-outlined text-primary text-lg">phone</span>
-                                Số Điện Thoại <span class="text-primary">*</span>
+                                Số người tham gia <span class="text-primary">*</span>
                             </span>
                         </label>
                         <input type="tel" id="phone" name="phone" required
                             class="w-full px-4 py-3 rounded-xl border border-primary/20 bg-background-light text-text-main placeholder-text-muted focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
-                            placeholder="Nhập số điện thoại của bạn" />
+                            placeholder="Nhập số người tham gia" />
                     </div>
                     <div class="pt-4">
                         <button type="submit"
@@ -805,6 +816,125 @@
                 </form>
             </div>
         </section>
+        <section id="album"
+            class="py-16 px-4 bg-gradient-to-b from-primary/20 via-primary/15 to-primary/10 relative overflow-hidden reveal-hidden">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-12">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-4">
+                        <span class="material-symbols-outlined text-sm">photo_library</span>
+                        Album Ảnh
+                    </div>
+                    <div class="relative inline-block mb-4">
+                        <h2 class="text-text-main text-3xl md:text-4xl font-black leading-tight relative z-10">
+                            Hình Ảnh Của Bé Dâu Tây
+                        </h2>
+                        <div class="absolute -top-6 -right-6 w-10 h-10 rotate-12 animate-float">
+                            <svg class="drop-shadow-sm" fill="none" viewBox="0 0 100 120"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M50 115C25 115 5 80 5 50C5 25 25 15 50 15C75 15 95 25 95 50C95 80 75 115 50 115Z"
+                                    fill="#ee2b4b"></path>
+                                <path d="M50 15C45 5 35 15 25 10C35 25 45 20 50 25C55 20 65 25 75 10C65 15 55 5 50 15Z"
+                                    fill="#4ade80"></path>
+                                <circle cx="35" cy="45" fill="white" opacity="0.6" r="4"></circle>
+                                <circle cx="65" cy="45" fill="white" opacity="0.6" r="4"></circle>
+                                <circle cx="50" cy="75" fill="white" opacity="0.6" r="4"></circle>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="text-text-muted text-lg leading-relaxed max-w-2xl mx-auto">
+                        Những khoảnh khắc đáng yêu và ấm áp của bé trong những tấm hình
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-primary/10">
+                    <div class="relative w-full bg-gradient-to-br from-primary/10 via-primary/5 to-background-light">
+                        <div
+                            class="aspect-[16/10] md:aspect-[20/10] relative overflow-hidden bg-gray-50 group flex items-center justify-center">
+                            <img id="album-image" src="images/album/0T1A9444.jpg" alt="Album photo"
+                                class="max-w-full max-h-full object-contain transition-all duration-500">
+                            <!-- màu hồng -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+
+                            <!-- Previous Button -->
+                            <button id="prev-btn"
+                                class="absolute left-4 top-1/2 -translate-y-1/2 z-20 flex items-center justify-center size-12 md:size-14 rounded-full bg-white/90 text-primary shadow-lg hover:bg-white hover:scale-110 transition-all duration-300 hover:shadow-xl backdrop-blur-sm border border-white/50">
+                                <span class="material-symbols-outlined text-2xl md:text-3xl">chevron_left</span>
+                            </button>
+
+                            <!-- Next Button -->
+                            <button id="next-btn"
+                                class="absolute right-4 top-1/2 -translate-y-1/2 z-20 flex items-center justify-center size-12 md:size-14 rounded-full bg-white/90 text-primary shadow-lg hover:bg-white hover:scale-110 transition-all duration-300 hover:shadow-xl backdrop-blur-sm border border-white/50">
+                                <span class="material-symbols-outlined text-2xl md:text-3xl">chevron_right</span>
+                            </button>
+
+                            <!-- Image Counter -->
+                            <div
+                                class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-4 py-2 rounded-full bg-black/50 text-white backdrop-blur-sm">
+                                <span id="image-counter" class="font-semibold text-sm md:text-base">1 / 11</span>
+                            </div>
+                        </div>
+
+                        <!-- Thumbnails -->
+                        <div class="px-4 md:px-6 py-6">
+                            <p class="text-text-muted text-sm font-medium mb-4">Nhấp vào ảnh để xem chi tiết</p>
+                            <div class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+                                <div id="thumbnails-container" class="flex gap-3 snap-x snap-mandatory">
+                                    <!-- Thumbnails will be generated by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image Info -->
+                    <div
+                        class="px-4 md:px-8 py-6 bg-gradient-to-r from-primary/5 to-transparent border-t border-primary/10">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 id="image-title" class="text-text-main text-lg font-bold">Khoảnh khắc đáng nhớ</h3>
+                                <p id="image-date" class="text-text-muted text-sm">Từ album của bé Dâu Tây</p>
+                            </div>
+                            <button id="fullscreen-btn"
+                                class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300 hover:scale-110"
+                                title="Xem toàn màn hình">
+                                <span class="material-symbols-outlined text-xl">fullscreen</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fullscreen Modal -->
+                <div id="fullscreen-modal"
+                    class="hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-sm flex items-center justify-center p-4">
+                    <div
+                        class="relative w-full h-full max-w-6xl max-h-screen flex flex-col items-center justify-center">
+                        <img id="fullscreen-image" src="" alt="Album photo fullscreen"
+                            class="max-w-full max-h-[90vh] object-contain rounded-lg">
+
+                        <!-- Close Button -->
+                        <button id="fullscreen-close-btn"
+                            class="absolute top-4 right-4 flex items-center justify-center size-12 rounded-full bg-white/20 text-white hover:bg-white/30 transition-all duration-300 hover:scale-110 backdrop-blur-sm">
+                            <span class="material-symbols-outlined text-2xl">close</span>
+                        </button>
+
+                        <!-- Navigation in Fullscreen -->
+                        <button id="fullscreen-prev-btn"
+                            class="absolute left-4 flex items-center justify-center size-12 rounded-full bg-white/20 text-white hover:bg-white/30 transition-all duration-300 hover:scale-110 backdrop-blur-sm">
+                            <span class="material-symbols-outlined text-2xl">chevron_left</span>
+                        </button>
+
+                        <button id="fullscreen-next-btn"
+                            class="absolute right-4 flex items-center justify-center size-12 rounded-full bg-white/20 text-white hover:bg-white/30 transition-all duration-300 hover:scale-110 backdrop-blur-sm">
+                            <span class="material-symbols-outlined text-2xl">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section id="wishes" class="py-16 px-4 bg-background-light relative overflow-hidden reveal-hidden">
             <div class="absolute top-0 right-0 w-32 h-32 opacity-[0.03] rotate-45 pointer-events-none">
                 <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -1147,13 +1277,13 @@
             }
 
             // Validate phone number (basic check)
-            const phoneRegex = /^[0-9]{10,11}$/;
-            if (!phoneRegex.test(phone.replace(/\s/g, ''))) {
-                messageDiv.className = 'mt-4 p-4 rounded-xl text-sm font-medium text-center bg-red-50 text-red-600 border border-red-200';
-                messageDiv.textContent = 'Số điện thoại không hợp lệ! Vui lòng nhập số điện thoại 10-11 chữ số.';
-                messageDiv.classList.remove('hidden');
-                return;
-            }
+            // const phoneRegex = /^[0-9]{10,11}$/;
+            // if (!phoneRegex.test(phone.replace(/\s/g, ''))) {
+            //     messageDiv.className = 'mt-4 p-4 rounded-xl text-sm font-medium text-center bg-red-50 text-red-600 border border-red-200';
+            //     messageDiv.textContent = 'Số điện thoại không hợp lệ! Vui lòng nhập số điện thoại 10-11 chữ số.';
+            //     messageDiv.classList.remove('hidden');
+            //     return;
+            // }
 
             // Show loading state
             messageDiv.className = 'mt-4 p-4 rounded-xl text-sm font-medium text-center bg-blue-50 text-blue-600 border border-blue-200';
@@ -1529,6 +1659,204 @@
                     }
                 });
             });
+
+            // Link Album button to album section
+            const albumViewBtn = document.getElementById('album-view-btn');
+            if (albumViewBtn) {
+                albumViewBtn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const albumSection = document.getElementById('album');
+                    if (albumSection) {
+                        const headerHeight = document.querySelector('header').offsetHeight;
+                        const targetPosition = albumSection.offsetTop - headerHeight;
+
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+
+                        // Close mobile menu if open
+                        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                            menuIcon.textContent = 'menu';
+                        }
+                    }
+                });
+            }
+        });
+
+        // Album functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const albumImages = [
+                '0T1A9444.jpg',
+                '0T1A9502.jpg',
+                '0T1A9522.jpg',
+                '0T1A9595.jpg',
+                '0T1A9675.jpg',
+                '0T1A9691.jpg',
+                '0T1A9691.jpg11.jpg',
+                '0T1A9741.jpg',
+                '0T1A9759.jpg',
+                '0T1A9785.jpg',
+                '0T1A9791.jpg'
+            ];
+
+            let currentImageIndex = 0;
+
+            const albumImage = document.getElementById('album-image');
+            const imageCounter = document.getElementById('image-counter');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const fullscreenBtn = document.getElementById('fullscreen-btn');
+            const fullscreenModal = document.getElementById('fullscreen-modal');
+            const fullscreenImage = document.getElementById('fullscreen-image');
+            const fullscreenCloseBtn = document.getElementById('fullscreen-close-btn');
+            const fullscreenPrevBtn = document.getElementById('fullscreen-prev-btn');
+            const fullscreenNextBtn = document.getElementById('fullscreen-next-btn');
+            const thumbnailsContainer = document.getElementById('thumbnails-container');
+
+            // Generate thumbnails
+            function generateThumbnails() {
+                thumbnailsContainer.innerHTML = '';
+                albumImages.forEach((img, index) => {
+                    const thumbnail = document.createElement('img');
+                    thumbnail.src = `images/album/${img}`;
+                    thumbnail.alt = `Thumbnail ${index + 1}`;
+                    thumbnail.className = `h-16 md:h-20 rounded-lg object-cover cursor-pointer transition-all snap-start flex-shrink-0 ${index === currentImageIndex
+                        ? 'ring-2 ring-primary scale-105'
+                        : 'opacity-70 hover:opacity-100'
+                        }`;
+                    thumbnail.addEventListener('click', () => {
+                        currentImageIndex = index;
+                        updateAlbumImage();
+                    });
+                    thumbnailsContainer.appendChild(thumbnail);
+                });
+            }
+
+            // Update album image
+            function updateAlbumImage() {
+                const img = new Image();
+                img.onload = function () {
+                    albumImage.src = img.src;
+                    fullscreenImage.src = img.src;
+                    imageCounter.textContent = `${currentImageIndex + 1} / ${albumImages.length}`;
+                    generateThumbnails();
+                };
+                img.onerror = function () {
+                    console.error('Failed to load image:', albumImages[currentImageIndex]);
+                };
+                img.src = `images/album/${albumImages[currentImageIndex]}`;
+            }
+
+            // Navigation functions
+            function goToNext() {
+                currentImageIndex = (currentImageIndex + 1) % albumImages.length;
+                updateAlbumImage();
+            }
+
+            function goToPrev() {
+                currentImageIndex =
+                    (currentImageIndex - 1 + albumImages.length) % albumImages.length;
+                updateAlbumImage();
+            }
+
+            // Event listeners for main buttons
+            nextBtn.addEventListener('click', goToNext);
+            prevBtn.addEventListener('click', goToPrev);
+
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (fullscreenModal.classList.contains('hidden')) {
+                    if (e.key === 'ArrowRight') goToNext();
+                    if (e.key === 'ArrowLeft') goToPrev();
+                }
+            });
+
+            // Fullscreen functionality
+            fullscreenBtn.addEventListener('click', () => {
+                fullscreenModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+
+            fullscreenCloseBtn.addEventListener('click', () => {
+                fullscreenModal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            });
+
+            fullscreenPrevBtn.addEventListener('click', goToPrev);
+            fullscreenNextBtn.addEventListener('click', goToNext);
+
+            // Close fullscreen on ESC key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !fullscreenModal.classList.contains('hidden')) {
+                    fullscreenModal.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Close fullscreen when clicking outside image
+            fullscreenModal.addEventListener('click', (e) => {
+                if (
+                    e.target === fullscreenModal ||
+                    (e.target.tagName !== 'IMG' &&
+                        e.target.tagName !== 'BUTTON' &&
+                        e.target.className.includes('material-symbols-outlined'))
+                ) {
+                    fullscreenModal.classList.add('hidden');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            // Initialize
+            updateAlbumImage();
+
+            // Touch swipe support for mobile
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            function handleSwipe() {
+                if (touchEndX < touchStartX - 50) {
+                    goToNext();
+                }
+                if (touchEndX > touchStartX + 50) {
+                    goToPrev();
+                }
+            }
+
+            albumImage.addEventListener(
+                'touchstart',
+                (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                },
+                false
+            );
+
+            albumImage.addEventListener(
+                'touchend',
+                (e) => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    handleSwipe();
+                },
+                false
+            );
+
+            fullscreenImage.addEventListener(
+                'touchstart',
+                (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                },
+                false
+            );
+
+            fullscreenImage.addEventListener(
+                'touchend',
+                (e) => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    handleSwipe();
+                },
+                false
+            );
         });
     </script>
 
